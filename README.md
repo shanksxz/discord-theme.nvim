@@ -3,7 +3,8 @@
 Neovim colorscheme ported from [zangetsu02/zed-discord-theme](https://github.com/zangetsu02/zed-discord-theme).  
 Two variants, colors sourced directly from the original Zed JSON files.
 
-![preview](assets/dark.png)
+![dark](assets/dark.png)
+![onyx](assets/onyx.png)
 
 ## Variants
 
@@ -92,8 +93,6 @@ All colors taken directly from the Zed theme JSON.
 
 <details>
 <summary>Click to expand</summary>
-
-![onyx](assets/onyx.png)
 
 ![preview-1](assets/preview-1.png)
 
